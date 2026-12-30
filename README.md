@@ -35,6 +35,8 @@ Build something, test it, find what breaks, then fix it.
 | **Relocating to** | Ilmenau, Germany                                                                            |
 | **Looking for**   | Junior Software Engineer · Backend Engineer · Werkstudent · Software Engineering Internship |
 | **Available**     | 1 April 2027                                                                                |                                                          
+| **Resume** | [Backend CV (PDF)](https://pavann19.github.io/Pavan_kumar_gannoju_portfolio/Pavan_Kumar_Gannoju_Backend_Germany_CV.pdf) |
+| **Problem solving** | 628 LeetCode (110 Hard) · 295 Codeforces |
 ---
 
 ## Education
@@ -110,10 +112,10 @@ Build something, test it, find what breaks, then fix it.
 **AI Intern (with Research Team Lead responsibilities)**
 *March 2025 – November 2025 · Remote*
 
-* Led a team of **5 interns** in an R&D unit focused on generative-AI security and trustworthy AI systems.
-* Led the architectural design of a **white-box input-control protocol** for expressive zero-shot voice cloning with Mixture-of-Experts models (*“Guided Multi-Modal Sampling…” — manuscript*).
-* Built a **defence-in-depth framework** against prompt injection, data poisoning and adversarial manipulation in LLMs (*“AI Tamper-Proofing and Data Integrity…” — manuscript*).
-* Defined research protocols, ran empirical benchmarking and managed the research-publication workflow.
+* Led five fellow interns in generative-AI security R&D, coordinating experiments, implementation reviews and reproducible evaluation workflows.
+* Built modular Python/FastAPI backend services and retrieval pipelines for internal AI tooling; supported initial Docker/Kubernetes deployments and internal demonstrations.
+* Implemented and ran prompt-injection and data-poisoning experiments and contributed findings to confidential research manuscripts submitted for peer review.
+* Built a biomedical RAG prototype using E5 embeddings, FAISS and Flan-T5; fine-tuned BERT and T5 using PyTorch and Hugging Face, including LoRA/QLoRA experiments.
 
 ### Digital Nexus AI
 
