@@ -120,10 +120,8 @@ Build something, test it, find what breaks, then fix it.
 **Gen AI / LLM Intern**
 *May 2025 – September 2025 · Remote*
 
-* Built Python backend services and REST APIs.
-* Worked on service-to-service communication and request flows.
-* Debugged backend issues using logs and request analysis.
-* Added unit and functional tests.
+* Individually built four internship prototypes: a task-breakdown agent, source-code documentation generator, codebase Q&A application and PDF chatbot.
+* Implemented LLM-assisted task decomposition, source-code processing and document retrieval for testing and demonstrations, integrating Python/FastAPI components where applicable.
 
 ---
 
