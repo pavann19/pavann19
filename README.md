@@ -45,7 +45,7 @@ Build something, test it, find what breaks, then fix it.
 **Technische Universität Ilmenau, Germany**<br>
 *Incoming Student · April 2027*
 
-**B.Tech in Computer Science and Engineering**<br>
+**B.Tech in Computer Science and Engineering (AI/ML)**<br>
 **Jawaharlal Nehru Technological University Hyderabad**<br>
 *Graduated · April 2026*
 
