@@ -129,6 +129,7 @@ Build something, test it, find what breaks, then fix it.
 
 ## Certifications
 
+* Major Certification in Artificial Intelligence — IIT Ropar, with Masai and NSDC (September 2024 – February 2026)
 * Google Cybersecurity Professional Certificate
 * Microsoft Cybersecurity & OS Fundamentals
 * SAP Code Unnati Advanced Training Program
